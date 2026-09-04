@@ -1,0 +1,10 @@
+Last updated: 2026-08-14T14:59:58
+
+Files (4):
+  code.txt
+  ffmpeg.exe
+  ffplay.exe
+  ffprobe.exe
+
+Subdirectories (0):
+  (none)
